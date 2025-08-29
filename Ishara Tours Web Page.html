@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ishara Travels - Startup</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+    .startup {
+      background: url('https://upload.wikimedia.org/wikipedia/commons/0/0d/Sigiriya_from_below.jpg') no-repeat center center fixed;
+      background-size: cover;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+    .startup h1 {
+      font-size: 3em;
+      margin: 0 0 20px 0;
+    }
+    .startup p {
+      font-size: 1.5em;
+      margin-bottom: 20px;
+    }
+    .startup img {
+      width: 300px;
+      border-radius: 10px;
+      margin: 20px 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    }
+    .startup button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      background: #007b5e;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .startup button:hover {
+      background: #005f47;
+    }
+    .main-page {
+      display: none;
+    }
+    header, footer {
+      text-align: center;
+    }
+    .rating {
+      color: #FFD700;
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+  </style>
+  <script>
+    function openMainPage() {
+      document.querySelector('.startup').style.display = 'none';
+      document.querySelector('.main-page').style.display = 'block';
+    }
+  </script>
+</head>
+<body>
+  <!-- Startup Page -->
+  <div class="startup">
+    <h1>Welcome to Ishara Travels</h1>
+    <p>Discover Sri Lanka - The Wonder of Asia</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Sigiriya_from_below.jpg" alt="Sigiriya Rock Fortress">
+    <div class="rating">★★★★★ 4.8/5</div>
+    <button onclick="openMainPage()">Enter Site</button>
+  </div>
+
+  <!-- Main Page -->
+  <div class="main-page">
+    <header style="background: rgba(0,123,94,0.9); color:white; padding:20px;">
+      <h1>Ishara Travels</h1>
+      <p>Explore the Wonder of Asia - Sri Lanka</p>
+      <div class="rating">★★★★★ 4.8/5</div>
+    </header>
+
+    <section class="contact" style="background:rgba(224,247,244,0.95); margin:15px; padding:20px; border-radius:10px;">
+      <h2>Contact Us</h2>
+      <p>WhatsApp: <a href="https://wa.me/94772396398" target="_blank">077 239 6398</a></p>
+      <p>Phone: <a href="tel:+94702396398">070 239 6398</a></p>
+      <p>Email: <a href="mailto:isharaindika925@gmail.com">isharaindika925@gmail.com</a></p>
+    </section>
+
+    <section class="services" style="background:rgba(255,255,255,0.9); margin:15px; padding:20px; border-radius:10px;">
+      <h2>Our Services</h2>
+      <ul>
+        <li>Airport Pick Up & Drop</li>
+        <li>Around Tours</li>
+        <li>Wedding Hire</li>
+        <li>Custom Travel Packages</li>
+      </ul>
+    </section>
+
+    <section class="attractions" style="background:rgba(255,255,255,0.9); margin:15px; padding:20px; border-radius:10px;">
+      <h2>Top Tourist Attractions in Sri Lanka</h2>
+      <p>Discover the breathtaking beauty of Sri Lanka with Ishara Travels. From golden beaches to cultural wonders, we take you on unforgettable journeys.</p>
+      <ul>
+        <li>Sigiriya Rock Fortress</li>
+        <li>Temple of the Tooth - Kandy</li>
+        <li>Ella & Nine Arches Bridge</li>
+        <li>Galle Fort</li>
+        <li>Yala National Park</li>
+        <li>Nuwara Eliya Tea Plantations</li>
+        <li>Mirissa & Bentota Beaches</li>
+      </ul>
+
+      <div class="gallery" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:15px; margin-top:20px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Sigiriya_from_below.jpg" alt="Sigiriya Rock Fortress" style="width:100%; border-radius:10px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Temple_of_the_Tooth.jpg" alt="Temple of the Tooth Kandy" style="width:100%; border-radius:10px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Nine_Arch_Bridge%2C_Ella.jpg" alt="Nine Arches Bridge Ella" style="width:100%; border-radius:10px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Galle_fort_Sri_Lanka.jpg" alt="Galle Fort" style="width:100%; border-radius:10px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Leopard_Yala_National_Park_Sri_Lanka.jpg" alt="Yala National Park" style="width:100%; border-radius:10px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Nuwara_Eliya_Tea_Plantations.jpg" alt="Nuwara Eliya Tea Plantations" style="width:100%; border-radius:10px;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Mirissa_Beach_Sri_Lanka.jpg" alt="Mirissa Beach" style="width:100%; border-radius:10px;">
+      </div>
+    </section>
+
+    <footer style="background:rgba(0,123,94,0.9); color:white; padding:15px;">
+      <p>&copy; 2025 Ishara Travels | Discover Sri Lanka - The Wonder of Asia</p>
+    </footer>
+  </div>
+</body>
+</html>
